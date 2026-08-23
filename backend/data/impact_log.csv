@@ -1,0 +1,151 @@
+log_id,event_type,medicine_name,quantity,weight_grams,beneficiary_type,beneficiary_name,city,created_at
+LOG-0001,redistributed,Ibuprofen 400mg,15,191.5,clinic,People's Health Centre,Mysuru,2026-06-12 06:55:30
+LOG-0002,collected,Clonazepam 0.5mg,49,535.6,,,Hyderabad,2026-07-04 21:27:30
+LOG-0003,redistributed,Omeprazole 20mg,31,360.6,clinic,Aarogya Trust,Chennai,2026-07-02 13:39:30
+LOG-0004,collected,Ibuprofen 400mg,38,445.8,,,Chennai,2026-06-24 20:49:30
+LOG-0005,redistributed,Insulin Glargine,44,642.0,ngo,Jan Swasthya NGO,Pune,2026-06-01 02:33:30
+LOG-0006,collected,Lisinopril 5mg,50,567.9,,,Pune,2026-05-21 20:27:30
+LOG-0007,redistributed,Lisinopril 5mg,12,163.6,clinic,Aarogya Trust,Pune,2026-06-10 23:58:30
+LOG-0008,disposed,Paracetamol 500mg,23,255.2,,,Pune,2026-06-30 23:48:30
+LOG-0009,collected,Ibuprofen 400mg,18,214.8,,,Pune,2026-06-02 02:48:30
+LOG-0010,redistributed,Vitamin D3 Tablets,11,157.7,clinic,City Free Clinic,Delhi,2026-06-21 10:05:30
+LOG-0011,collected,Cetirizine 10mg,8,69.6,,,Mumbai,2026-06-14 13:17:30
+LOG-0012,disposed,Amoxicillin 250mg,40,581.8,,,Jaipur,2026-06-25 22:06:30
+LOG-0013,collected,Ibuprofen 400mg,46,576.0,,,Bengaluru,2026-06-18 01:29:30
+LOG-0014,redistributed,Clonazepam 0.5mg,19,263.4,clinic,Hope Foundation,Mysuru,2026-06-24 21:51:30
+LOG-0015,redistributed,Salbutamol Inhaler,55,658.7,clinic,Jan Swasthya NGO,Bengaluru,2026-07-04 11:28:30
+LOG-0016,redistributed,Amlodipine 5mg,23,335.1,clinic,People's Health Centre,Jaipur,2026-06-02 19:51:30
+LOG-0017,disposed,Insulin Glargine,17,190.6,,,Pune,2026-06-15 06:01:30
+LOG-0018,redistributed,Azithromycin 250mg,5,61.4,hospital,People's Health Centre,Hyderabad,2026-05-24 05:36:30
+LOG-0019,collected,Cough Syrup 100ml,37,343.9,,,Mumbai,2026-06-10 14:41:30
+LOG-0020,disposed,Ibuprofen 400mg,25,241.2,,,Pune,2026-07-06 03:23:30
+LOG-0021,redistributed,Amlodipine 5mg,24,308.4,clinic,Hope Foundation,Mysuru,2026-06-19 15:24:30
+LOG-0022,collected,Atorvastatin 10mg,34,491.7,,,Pune,2026-06-10 14:15:30
+LOG-0023,disposed,Atorvastatin 10mg,45,429.6,,,Mumbai,2026-06-18 00:08:30
+LOG-0024,redistributed,Ibuprofen 400mg,14,201.5,clinic,Jan Swasthya NGO,Delhi,2026-06-09 13:12:30
+LOG-0025,disposed,Cetirizine 10mg,48,561.5,,,Chennai,2026-06-30 19:19:30
+LOG-0026,collected,Metformin 500mg,41,492.4,,,Mumbai,2026-05-31 19:35:30
+LOG-0027,disposed,Azithromycin 250mg,25,235.9,,,Jaipur,2026-06-08 08:04:30
+LOG-0028,redistributed,Metformin 500mg,37,414.3,ngo,Aarogya Trust,Mysuru,2026-06-27 19:21:30
+LOG-0029,redistributed,Ranitidine 150mg,34,272.7,hospital,Hope Foundation,Delhi,2026-06-11 02:55:30
+LOG-0030,collected,Clonazepam 0.5mg,9,106.1,,,Mysuru,2026-06-13 13:43:30
+LOG-0031,collected,Metformin 500mg,35,313.2,,,Hyderabad,2026-06-10 05:58:30
+LOG-0032,redistributed,Pantoprazole 40mg,29,409.5,hospital,Aarogya Trust,Mumbai,2026-06-30 14:05:30
+LOG-0033,collected,Pantoprazole 40mg,12,106.7,,,Delhi,2026-06-01 23:14:30
+LOG-0034,collected,Amoxicillin 250mg,53,690.8,,,Hyderabad,2026-06-16 21:04:30
+LOG-0035,disposed,Ranitidine 150mg,29,263.5,,,Delhi,2026-06-20 21:25:30
+LOG-0036,disposed,Atorvastatin 10mg,7,101.9,,,Mysuru,2026-06-09 15:58:30
+LOG-0037,collected,Cetirizine 10mg,18,219.3,,,Mysuru,2026-05-29 10:19:30
+LOG-0038,collected,Cetirizine 10mg,52,495.1,,,Mysuru,2026-06-08 04:13:30
+LOG-0039,disposed,Vitamin D3 Tablets,37,378.6,,,Chennai,2026-06-21 12:11:30
+LOG-0040,disposed,Cetirizine 10mg,24,261.5,,,Pune,2026-05-24 19:33:30
+LOG-0041,disposed,Paracetamol 500mg,40,439.6,,,Jaipur,2026-06-24 15:04:30
+LOG-0042,disposed,Paracetamol 500mg,27,315.1,,,Hyderabad,2026-05-24 22:57:30
+LOG-0043,collected,Cough Syrup 100ml,14,135.6,,,Delhi,2026-06-24 18:17:30
+LOG-0044,redistributed,Lisinopril 5mg,59,702.2,hospital,Hope Foundation,Mumbai,2026-05-31 22:21:30
+LOG-0045,collected,Salbutamol Inhaler,20,289.1,,,Chennai,2026-06-14 15:42:30
+LOG-0046,redistributed,Metformin 500mg,39,477.2,ngo,Hope Foundation,Mysuru,2026-06-18 23:04:30
+LOG-0047,disposed,Metformin 500mg,17,202.5,,,Jaipur,2026-05-29 12:05:30
+LOG-0048,disposed,Omeprazole 20mg,60,873.6,,,Bengaluru,2026-06-17 11:34:30
+LOG-0049,redistributed,Ibuprofen 400mg,20,205.0,clinic,City Free Clinic,Pune,2026-06-11 04:12:30
+LOG-0050,redistributed,Salbutamol Inhaler,34,482.1,hospital,Jan Swasthya NGO,Jaipur,2026-06-20 00:15:30
+LOG-0051,disposed,Atorvastatin 10mg,56,527.6,,,Chennai,2026-06-06 00:49:30
+LOG-0052,redistributed,Cough Syrup 100ml,7,101.8,ngo,City Free Clinic,Hyderabad,2026-07-05 03:12:30
+LOG-0053,collected,Lisinopril 5mg,14,193.7,,,Jaipur,2026-06-21 23:11:30
+LOG-0054,disposed,Ranitidine 150mg,46,632.6,,,Jaipur,2026-06-15 02:59:30
+LOG-0055,redistributed,Multivitamin Capsules,15,171.3,hospital,City Free Clinic,Mysuru,2026-06-27 12:13:30
+LOG-0056,disposed,Doxycycline 100mg,7,93.5,,,Hyderabad,2026-07-01 14:44:30
+LOG-0057,redistributed,Vitamin D3 Tablets,58,649.1,ngo,City Free Clinic,Mysuru,2026-07-06 05:15:30
+LOG-0058,redistributed,Folic Acid 5mg,45,362.1,clinic,Aarogya Trust,Hyderabad,2026-05-24 20:46:30
+LOG-0059,redistributed,Amoxicillin 250mg,6,82.2,hospital,People's Health Centre,Hyderabad,2026-06-18 11:15:30
+LOG-0060,disposed,Azithromycin 250mg,11,102.8,,,Pune,2026-06-03 07:32:30
+LOG-0061,disposed,Pantoprazole 40mg,22,246.7,,,Delhi,2026-07-01 00:22:30
+LOG-0062,redistributed,Cetirizine 10mg,24,255.4,ngo,Hope Foundation,Jaipur,2026-06-30 23:23:30
+LOG-0063,collected,Paracetamol 500mg,45,626.3,,,Chennai,2026-06-26 09:16:30
+LOG-0064,disposed,Clonazepam 0.5mg,59,559.3,,,Jaipur,2026-06-03 10:33:30
+LOG-0065,disposed,Insulin Glargine,7,82.6,,,Mysuru,2026-05-24 02:50:30
+LOG-0066,collected,Azithromycin 250mg,59,782.7,,,Hyderabad,2026-06-22 17:38:30
+LOG-0067,collected,Metformin 500mg,24,334.7,,,Chennai,2026-06-20 16:54:30
+LOG-0068,redistributed,Salbutamol Inhaler,53,443.9,clinic,Hope Foundation,Hyderabad,2026-06-03 12:25:30
+LOG-0069,collected,Cetirizine 10mg,58,625.1,,,Chennai,2026-05-28 16:09:30
+LOG-0070,collected,Amoxicillin 250mg,45,472.1,,,Hyderabad,2026-06-07 20:33:30
+LOG-0071,redistributed,Cough Syrup 100ml,16,217.4,clinic,Aarogya Trust,Bengaluru,2026-06-30 16:29:30
+LOG-0072,collected,Metformin 500mg,22,289.9,,,Chennai,2026-05-21 15:38:30
+LOG-0073,collected,Pantoprazole 40mg,11,146.6,,,Bengaluru,2026-06-16 21:24:30
+LOG-0074,collected,Vitamin D3 Tablets,10,115.9,,,Bengaluru,2026-06-07 18:12:30
+LOG-0075,collected,Amoxicillin 250mg,10,134.9,,,Hyderabad,2026-06-30 16:09:30
+LOG-0076,redistributed,Amoxicillin 250mg,23,211.3,ngo,People's Health Centre,Hyderabad,2026-06-20 17:14:30
+LOG-0077,collected,Azithromycin 250mg,13,109.8,,,Hyderabad,2026-06-18 20:38:30
+LOG-0078,collected,Insulin Glargine,31,452.9,,,Jaipur,2026-07-02 00:31:30
+LOG-0079,collected,Folic Acid 5mg,44,354.1,,,Hyderabad,2026-06-30 07:28:30
+LOG-0080,redistributed,Amlodipine 5mg,58,798.4,hospital,Aarogya Trust,Mumbai,2026-06-14 21:55:30
+LOG-0081,redistributed,Lisinopril 5mg,25,368.8,clinic,City Free Clinic,Chennai,2026-06-06 01:36:30
+LOG-0082,redistributed,Lisinopril 5mg,52,518.0,hospital,People's Health Centre,Hyderabad,2026-06-21 01:23:30
+LOG-0083,disposed,Pantoprazole 40mg,12,111.1,,,Mysuru,2026-06-23 17:13:30
+LOG-0084,collected,Multivitamin Capsules,50,686.6,,,Hyderabad,2026-06-17 13:43:30
+LOG-0085,redistributed,Ibuprofen 400mg,13,142.5,ngo,Jan Swasthya NGO,Hyderabad,2026-05-25 07:02:30
+LOG-0086,disposed,Metformin 500mg,33,387.4,,,Hyderabad,2026-06-05 17:22:30
+LOG-0087,disposed,Ranitidine 150mg,7,95.8,,,Bengaluru,2026-06-12 12:50:30
+LOG-0088,collected,Atorvastatin 10mg,54,676.6,,,Mysuru,2026-05-25 00:37:30
+LOG-0089,redistributed,Clonazepam 0.5mg,46,399.8,hospital,Jan Swasthya NGO,Delhi,2026-06-09 08:47:30
+LOG-0090,redistributed,Doxycycline 100mg,52,558.4,clinic,People's Health Centre,Mumbai,2026-06-21 21:24:30
+LOG-0091,redistributed,Pantoprazole 40mg,6,87.5,hospital,Aarogya Trust,Mumbai,2026-07-01 07:54:30
+LOG-0092,collected,Pantoprazole 40mg,24,250.5,,,Bengaluru,2026-06-22 19:17:30
+LOG-0093,redistributed,Multivitamin Capsules,51,661.7,hospital,Hope Foundation,Mysuru,2026-06-17 09:56:30
+LOG-0094,collected,Amlodipine 5mg,46,534.2,,,Mumbai,2026-06-25 12:32:30
+LOG-0095,redistributed,Amlodipine 5mg,40,372.2,hospital,City Free Clinic,Hyderabad,2026-06-10 15:36:30
+LOG-0096,redistributed,Salbutamol Inhaler,6,48.2,ngo,Aarogya Trust,Delhi,2026-05-29 22:23:30
+LOG-0097,disposed,Omeprazole 20mg,22,299.1,,,Mumbai,2026-07-01 17:41:30
+LOG-0098,collected,Pantoprazole 40mg,25,351.0,,,Chennai,2026-06-29 03:05:30
+LOG-0099,redistributed,Folic Acid 5mg,29,324.9,clinic,Hope Foundation,Mumbai,2026-06-13 23:53:30
+LOG-0100,redistributed,Lisinopril 5mg,44,446.1,clinic,City Free Clinic,Mumbai,2026-06-16 08:32:30
+LOG-0101,collected,Pantoprazole 40mg,49,439.3,,,Hyderabad,2026-06-11 22:09:30
+LOG-0102,redistributed,Cough Syrup 100ml,16,160.3,clinic,City Free Clinic,Mumbai,2026-06-01 06:16:30
+LOG-0103,redistributed,Amlodipine 5mg,58,543.2,ngo,Jan Swasthya NGO,Hyderabad,2026-07-05 20:39:30
+LOG-0104,redistributed,Ranitidine 150mg,37,411.0,hospital,Aarogya Trust,Mumbai,2026-06-09 12:54:30
+LOG-0105,collected,Metformin 500mg,41,406.9,,,Pune,2026-06-22 02:45:30
+LOG-0106,redistributed,Azithromycin 250mg,54,648.5,clinic,Aarogya Trust,Pune,2026-05-31 19:40:30
+LOG-0107,disposed,Ranitidine 150mg,57,742.9,,,Delhi,2026-06-02 09:59:30
+LOG-0108,redistributed,Cough Syrup 100ml,11,108.2,clinic,City Free Clinic,Bengaluru,2026-06-17 10:19:30
+LOG-0109,disposed,Multivitamin Capsules,60,789.8,,,Chennai,2026-06-21 04:56:30
+LOG-0110,redistributed,Folic Acid 5mg,45,378.7,clinic,City Free Clinic,Chennai,2026-06-23 04:56:30
+LOG-0111,redistributed,Ranitidine 150mg,22,264.2,ngo,Jan Swasthya NGO,Bengaluru,2026-05-22 02:29:30
+LOG-0112,disposed,Vitamin D3 Tablets,53,667.3,,,Mumbai,2026-07-03 02:52:30
+LOG-0113,redistributed,Cetirizine 10mg,14,174.0,ngo,Aarogya Trust,Hyderabad,2026-06-05 07:11:30
+LOG-0114,collected,Salbutamol Inhaler,33,437.2,,,Chennai,2026-06-30 23:15:30
+LOG-0115,collected,Multivitamin Capsules,36,472.2,,,Jaipur,2026-07-05 12:42:30
+LOG-0116,collected,Pantoprazole 40mg,59,871.8,,,Delhi,2026-06-01 23:34:30
+LOG-0117,collected,Ibuprofen 400mg,22,265.0,,,Jaipur,2026-06-18 01:12:30
+LOG-0118,disposed,Amlodipine 5mg,48,647.4,,,Jaipur,2026-07-04 08:07:30
+LOG-0119,disposed,Amoxicillin 250mg,12,96.1,,,Hyderabad,2026-06-25 21:18:30
+LOG-0120,disposed,Omeprazole 20mg,49,691.9,,,Pune,2026-05-26 02:37:30
+LOG-0121,collected,Metformin 500mg,46,659.0,,,Mumbai,2026-07-01 00:05:30
+LOG-0122,redistributed,Paracetamol 500mg,30,387.8,clinic,City Free Clinic,Mysuru,2026-06-08 15:42:30
+LOG-0123,collected,Omeprazole 20mg,35,446.6,,,Mysuru,2026-05-30 04:14:30
+LOG-0124,collected,Amoxicillin 250mg,49,437.3,,,Bengaluru,2026-06-28 22:03:30
+LOG-0125,collected,Cetirizine 10mg,29,306.6,,,Pune,2026-06-30 08:27:30
+LOG-0126,disposed,Vitamin D3 Tablets,29,261.0,,,Mysuru,2026-06-27 15:04:30
+LOG-0127,collected,Folic Acid 5mg,46,570.2,,,Mumbai,2026-06-13 12:34:30
+LOG-0128,redistributed,Cough Syrup 100ml,44,389.9,ngo,Hope Foundation,Hyderabad,2026-06-30 06:59:30
+LOG-0129,collected,Pantoprazole 40mg,32,400.4,,,Delhi,2026-06-28 04:30:30
+LOG-0130,redistributed,Ranitidine 150mg,43,599.0,clinic,Jan Swasthya NGO,Pune,2026-05-23 10:53:30
+LOG-0131,redistributed,Omeprazole 20mg,38,512.5,ngo,Aarogya Trust,Delhi,2026-06-17 15:44:30
+LOG-0132,collected,Ibuprofen 400mg,29,246.4,,,Mysuru,2026-06-04 15:09:30
+LOG-0133,collected,Pantoprazole 40mg,25,295.6,,,Mumbai,2026-05-30 22:24:30
+LOG-0134,collected,Ibuprofen 400mg,54,531.1,,,Mysuru,2026-05-30 09:47:30
+LOG-0135,collected,Paracetamol 500mg,55,632.9,,,Hyderabad,2026-06-17 15:02:30
+LOG-0136,redistributed,Cough Syrup 100ml,49,487.2,clinic,People's Health Centre,Pune,2026-06-01 16:38:30
+LOG-0137,disposed,Metformin 500mg,37,397.2,,,Bengaluru,2026-06-26 18:27:30
+LOG-0138,redistributed,Lisinopril 5mg,49,541.0,ngo,Hope Foundation,Jaipur,2026-06-21 08:48:30
+LOG-0139,collected,Folic Acid 5mg,43,566.9,,,Bengaluru,2026-05-24 12:05:30
+LOG-0140,collected,Amoxicillin 250mg,50,733.6,,,Pune,2026-07-06 06:16:30
+LOG-0141,collected,Azithromycin 250mg,28,247.1,,,Mysuru,2026-06-18 11:51:30
+LOG-0142,redistributed,Amlodipine 5mg,56,694.0,clinic,Hope Foundation,Jaipur,2026-06-19 13:11:30
+LOG-0143,collected,Multivitamin Capsules,37,391.2,,,Pune,2026-06-04 17:37:30
+LOG-0144,redistributed,Atorvastatin 10mg,41,574.4,ngo,City Free Clinic,Mysuru,2026-06-04 11:45:30
+LOG-0145,redistributed,Cetirizine 10mg,7,95.4,hospital,City Free Clinic,Hyderabad,2026-06-25 10:12:30
+LOG-0146,collected,Cetirizine 10mg,25,213.6,,,Chennai,2026-06-16 02:55:30
+LOG-0147,redistributed,Atorvastatin 10mg,37,543.1,ngo,City Free Clinic,Bengaluru,2026-06-21 19:45:30
+LOG-0148,collected,Multivitamin Capsules,60,712.3,,,Mysuru,2026-06-17 01:42:30
+LOG-0149,collected,Pantoprazole 40mg,17,164.9,,,Chennai,2026-06-16 12:08:30
+LOG-0150,disposed,Clonazepam 0.5mg,36,425.7,,,Delhi,2026-06-23 11:50:30

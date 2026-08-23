@@ -1,0 +1,501 @@
+sample_id,medicine_name,days_since_expiry,packaging_intact,storage_temp_c,humidity_pct,label,confidence
+ML-0001,Vitamin D3 Tablets,-717,0,15.6,57.1,0,0.878
+ML-0002,Amoxicillin 250mg,-44,1,35.5,48.8,0,0.907
+ML-0003,Lisinopril 5mg,-518,1,29.3,41.9,1,0.868
+ML-0004,Paracetamol 500mg,-439,1,17.5,76.1,1,0.965
+ML-0005,Doxycycline 100mg,115,1,27.4,67.4,0,0.863
+ML-0006,Doxycycline 100mg,-457,0,17.0,58.4,0,0.822
+ML-0007,Vitamin D3 Tablets,-246,1,22.0,45.8,1,0.942
+ML-0008,Amlodipine 5mg,-79,0,22.3,33.7,0,0.757
+ML-0009,Clonazepam 0.5mg,-507,1,17.9,52.5,1,0.825
+ML-0010,Atorvastatin 10mg,367,1,41.0,40.4,0,0.786
+ML-0011,Insulin Glargine,-485,1,19.3,64.3,1,0.948
+ML-0012,Folic Acid 5mg,-648,1,37.6,46.4,0,0.726
+ML-0013,Cetirizine 10mg,-2,0,28.9,63.9,0,0.773
+ML-0014,Azithromycin 250mg,-667,0,38.1,57.8,0,0.854
+ML-0015,Atorvastatin 10mg,216,1,36.7,37.0,0,0.703
+ML-0016,Cetirizine 10mg,-463,1,37.2,48.6,0,0.876
+ML-0017,Metformin 500mg,462,1,39.8,33.7,0,0.979
+ML-0018,Omeprazole 20mg,592,0,36.9,34.6,0,0.937
+ML-0019,Amlodipine 5mg,-480,1,40.4,32.5,0,0.959
+ML-0020,Cough Syrup 100ml,78,0,15.8,64.2,0,0.748
+ML-0021,Omeprazole 20mg,-347,1,22.6,74.2,1,0.758
+ML-0022,Folic Acid 5mg,533,1,32.5,54.9,0,0.947
+ML-0023,Ibuprofen 400mg,-606,1,22.6,36.9,1,0.798
+ML-0024,Doxycycline 100mg,-220,1,41.7,69.1,0,0.801
+ML-0025,Ranitidine 150mg,262,1,39.6,55.1,0,0.809
+ML-0026,Azithromycin 250mg,-677,1,31.1,31.5,1,0.945
+ML-0027,Insulin Glargine,-611,0,29.3,68.3,0,0.98
+ML-0028,Azithromycin 250mg,-525,1,32.7,43.3,1,0.946
+ML-0029,Paracetamol 500mg,-281,0,24.6,72.0,0,0.937
+ML-0030,Azithromycin 250mg,-246,1,36.8,64.9,0,0.956
+ML-0031,Amoxicillin 250mg,710,1,40.6,58.2,0,0.858
+ML-0032,Omeprazole 20mg,278,1,19.7,31.9,0,0.716
+ML-0033,Folic Acid 5mg,-282,1,29.2,30.0,1,0.97
+ML-0034,Omeprazole 20mg,-463,1,34.4,75.9,1,0.953
+ML-0035,Amlodipine 5mg,-609,1,19.0,65.2,1,0.784
+ML-0036,Atorvastatin 10mg,347,1,40.9,48.7,0,0.964
+ML-0037,Salbutamol Inhaler,470,1,24.1,46.1,0,0.973
+ML-0038,Cough Syrup 100ml,579,0,32.5,38.7,0,0.971
+ML-0039,Folic Acid 5mg,0,1,33.0,70.7,0,0.806
+ML-0040,Lisinopril 5mg,-470,1,34.7,77.4,1,0.978
+ML-0041,Salbutamol Inhaler,432,1,19.9,45.9,0,0.926
+ML-0042,Folic Acid 5mg,-278,1,40.3,37.0,0,0.909
+ML-0043,Cetirizine 10mg,-20,1,19.5,74.3,1,0.771
+ML-0044,Amlodipine 5mg,184,1,22.2,42.5,0,0.719
+ML-0045,Insulin Glargine,-509,1,16.3,51.9,1,0.851
+ML-0046,Azithromycin 250mg,117,0,38.8,47.6,0,0.805
+ML-0047,Ibuprofen 400mg,453,1,19.4,33.7,0,0.937
+ML-0048,Lisinopril 5mg,-689,1,22.1,35.2,1,0.832
+ML-0049,Salbutamol Inhaler,-401,1,29.8,74.9,1,0.772
+ML-0050,Folic Acid 5mg,526,0,34.0,51.6,0,0.883
+ML-0051,Folic Acid 5mg,159,1,16.4,46.6,0,0.973
+ML-0052,Cough Syrup 100ml,697,1,32.8,44.9,0,0.727
+ML-0053,Salbutamol Inhaler,440,0,19.1,48.0,0,0.82
+ML-0054,Lisinopril 5mg,625,0,20.4,31.3,0,0.748
+ML-0055,Lisinopril 5mg,-563,0,37.8,45.4,0,0.811
+ML-0056,Ibuprofen 400mg,623,1,17.5,57.2,0,0.752
+ML-0057,Salbutamol Inhaler,26,1,27.0,43.2,0,0.83
+ML-0058,Cetirizine 10mg,-180,1,19.1,64.8,1,0.773
+ML-0059,Pantoprazole 40mg,378,0,41.2,59.5,0,0.855
+ML-0060,Salbutamol Inhaler,340,0,41.1,64.4,0,0.962
+ML-0061,Clonazepam 0.5mg,-248,0,23.1,49.7,0,0.939
+ML-0062,Paracetamol 500mg,298,1,18.2,67.9,0,0.748
+ML-0063,Azithromycin 250mg,-297,1,18.4,51.2,1,0.987
+ML-0064,Cough Syrup 100ml,-317,1,37.5,42.9,0,0.955
+ML-0065,Metformin 500mg,-552,0,30.0,57.6,0,0.94
+ML-0066,Doxycycline 100mg,208,1,36.2,61.2,0,0.846
+ML-0067,Cough Syrup 100ml,-500,0,19.0,58.3,0,0.863
+ML-0068,Atorvastatin 10mg,-514,1,36.2,73.4,0,0.946
+ML-0069,Cough Syrup 100ml,-190,0,32.7,58.6,0,0.832
+ML-0070,Azithromycin 250mg,-166,0,18.9,60.4,0,0.894
+ML-0071,Paracetamol 500mg,80,1,33.6,32.5,0,0.833
+ML-0072,Insulin Glargine,32,1,24.1,69.7,0,0.787
+ML-0073,Ibuprofen 400mg,695,1,41.3,41.4,0,0.784
+ML-0074,Multivitamin Capsules,-73,1,34.7,60.2,1,0.771
+ML-0075,Multivitamin Capsules,-298,0,35.0,68.0,0,0.943
+ML-0076,Paracetamol 500mg,325,1,16.8,65.5,0,0.813
+ML-0077,Doxycycline 100mg,434,1,19.7,73.8,0,0.756
+ML-0078,Paracetamol 500mg,-220,1,27.3,75.9,1,0.919
+ML-0079,Insulin Glargine,24,0,28.6,61.8,0,0.735
+ML-0080,Amoxicillin 250mg,-235,1,28.2,52.3,1,0.981
+ML-0081,Ibuprofen 400mg,471,1,24.3,71.9,0,0.772
+ML-0082,Metformin 500mg,-147,1,25.4,38.1,1,0.887
+ML-0083,Omeprazole 20mg,-277,1,33.3,43.5,1,0.848
+ML-0084,Amoxicillin 250mg,667,1,27.8,36.6,0,0.748
+ML-0085,Amoxicillin 250mg,-272,1,31.4,77.2,1,0.921
+ML-0086,Insulin Glargine,137,0,38.0,52.9,0,0.761
+ML-0087,Lisinopril 5mg,656,0,30.8,30.4,0,0.98
+ML-0088,Pantoprazole 40mg,419,1,23.1,35.4,0,0.718
+ML-0089,Insulin Glargine,581,1,38.3,43.1,0,0.899
+ML-0090,Lisinopril 5mg,-345,1,29.0,42.0,1,0.764
+ML-0091,Folic Acid 5mg,97,1,33.4,66.1,0,0.884
+ML-0092,Lisinopril 5mg,-199,0,25.9,66.8,0,0.863
+ML-0093,Clonazepam 0.5mg,-342,1,34.6,41.1,1,0.878
+ML-0094,Ibuprofen 400mg,645,1,28.7,72.3,0,0.935
+ML-0095,Ranitidine 150mg,-360,1,17.6,36.4,1,0.812
+ML-0096,Ranitidine 150mg,-356,1,32.7,41.1,1,0.804
+ML-0097,Lisinopril 5mg,131,1,25.0,59.3,0,0.83
+ML-0098,Atorvastatin 10mg,233,1,38.4,59.2,0,0.964
+ML-0099,Metformin 500mg,237,1,28.5,73.4,0,0.807
+ML-0100,Lisinopril 5mg,116,1,38.5,37.5,0,0.978
+ML-0101,Amlodipine 5mg,108,0,18.9,73.1,0,0.75
+ML-0102,Metformin 500mg,268,1,32.0,38.8,0,0.878
+ML-0103,Amoxicillin 250mg,195,1,20.7,68.7,0,0.861
+ML-0104,Azithromycin 250mg,272,1,18.5,51.7,0,0.82
+ML-0105,Cough Syrup 100ml,247,0,15.1,56.7,0,0.905
+ML-0106,Amoxicillin 250mg,-71,1,15.5,30.2,1,0.926
+ML-0107,Cetirizine 10mg,690,1,23.4,35.1,0,0.841
+ML-0108,Lisinopril 5mg,-388,1,37.2,44.9,0,0.781
+ML-0109,Doxycycline 100mg,491,1,26.7,64.3,0,0.737
+ML-0110,Ibuprofen 400mg,5,1,19.5,75.3,0,0.927
+ML-0111,Amoxicillin 250mg,-263,1,34.6,36.6,1,0.926
+ML-0112,Clonazepam 0.5mg,303,1,18.3,65.6,0,0.922
+ML-0113,Salbutamol Inhaler,581,1,35.8,61.2,0,0.866
+ML-0114,Paracetamol 500mg,625,1,32.6,31.0,0,0.893
+ML-0115,Cough Syrup 100ml,179,0,18.3,42.6,0,0.897
+ML-0116,Omeprazole 20mg,693,1,23.1,63.1,0,0.885
+ML-0117,Insulin Glargine,545,1,26.3,74.9,0,0.843
+ML-0118,Folic Acid 5mg,-489,1,18.1,35.3,1,0.798
+ML-0119,Omeprazole 20mg,-192,1,24.7,50.5,1,0.788
+ML-0120,Ranitidine 150mg,286,1,33.6,54.0,0,0.766
+ML-0121,Amoxicillin 250mg,645,1,39.5,71.8,0,0.887
+ML-0122,Vitamin D3 Tablets,-546,1,34.5,35.1,1,0.811
+ML-0123,Cetirizine 10mg,205,1,22.1,32.5,0,0.928
+ML-0124,Paracetamol 500mg,-135,1,36.6,45.6,0,0.907
+ML-0125,Atorvastatin 10mg,-637,1,38.0,63.2,0,0.748
+ML-0126,Pantoprazole 40mg,166,1,38.7,34.6,0,0.928
+ML-0127,Azithromycin 250mg,-497,0,25.8,52.8,0,0.934
+ML-0128,Ibuprofen 400mg,133,1,18.1,64.8,0,0.716
+ML-0129,Azithromycin 250mg,-518,0,39.6,54.1,0,0.859
+ML-0130,Multivitamin Capsules,-359,0,36.0,60.6,0,0.942
+ML-0131,Vitamin D3 Tablets,259,0,18.0,50.6,0,0.713
+ML-0132,Insulin Glargine,611,1,15.3,73.4,0,0.847
+ML-0133,Clonazepam 0.5mg,427,1,41.4,63.5,0,0.795
+ML-0134,Doxycycline 100mg,679,1,26.7,66.3,0,0.835
+ML-0135,Salbutamol Inhaler,-426,1,15.3,76.7,1,0.871
+ML-0136,Ibuprofen 400mg,285,1,17.0,54.6,0,0.767
+ML-0137,Insulin Glargine,-627,1,29.9,48.9,1,0.946
+ML-0138,Metformin 500mg,210,0,36.6,52.4,0,0.94
+ML-0139,Multivitamin Capsules,-83,1,41.5,67.3,0,0.705
+ML-0140,Salbutamol Inhaler,114,1,30.0,30.0,0,0.725
+ML-0141,Folic Acid 5mg,537,1,39.0,58.1,0,0.883
+ML-0142,Multivitamin Capsules,-32,1,37.3,70.8,0,0.936
+ML-0143,Amlodipine 5mg,417,0,34.3,48.2,0,0.827
+ML-0144,Atorvastatin 10mg,619,1,15.1,47.8,0,0.877
+ML-0145,Lisinopril 5mg,391,1,34.0,32.3,0,0.746
+ML-0146,Vitamin D3 Tablets,108,1,21.9,39.8,0,0.734
+ML-0147,Salbutamol Inhaler,-289,0,37.3,39.5,0,0.795
+ML-0148,Cough Syrup 100ml,-635,1,35.8,52.5,0,0.884
+ML-0149,Doxycycline 100mg,-455,0,15.1,66.8,0,0.855
+ML-0150,Cough Syrup 100ml,468,0,40.0,69.1,0,0.955
+ML-0151,Clonazepam 0.5mg,-375,1,17.8,62.9,1,0.895
+ML-0152,Amlodipine 5mg,302,0,26.3,60.4,0,0.894
+ML-0153,Cetirizine 10mg,-170,0,41.0,78.5,0,0.827
+ML-0154,Vitamin D3 Tablets,-448,0,31.3,74.3,0,0.843
+ML-0155,Ranitidine 150mg,-88,1,20.4,61.2,1,0.82
+ML-0156,Pantoprazole 40mg,647,1,41.5,62.5,0,0.968
+ML-0157,Doxycycline 100mg,381,1,34.2,68.0,0,0.857
+ML-0158,Clonazepam 0.5mg,438,0,33.2,74.7,0,0.849
+ML-0159,Cough Syrup 100ml,-704,1,15.7,37.3,1,0.911
+ML-0160,Omeprazole 20mg,-184,1,41.6,64.2,0,0.741
+ML-0161,Paracetamol 500mg,684,1,20.5,57.1,0,0.8
+ML-0162,Multivitamin Capsules,-521,1,35.0,58.1,0,0.767
+ML-0163,Lisinopril 5mg,689,1,40.0,49.4,0,0.968
+ML-0164,Amlodipine 5mg,400,1,15.4,42.6,0,0.874
+ML-0165,Multivitamin Capsules,-269,1,35.4,57.3,0,0.869
+ML-0166,Omeprazole 20mg,-128,0,19.8,64.1,0,0.752
+ML-0167,Azithromycin 250mg,322,1,25.2,51.4,0,0.856
+ML-0168,Vitamin D3 Tablets,-401,1,15.2,53.3,1,0.975
+ML-0169,Paracetamol 500mg,-416,1,31.1,68.7,1,0.9
+ML-0170,Lisinopril 5mg,274,1,17.0,65.4,0,0.847
+ML-0171,Azithromycin 250mg,336,1,36.2,38.0,0,0.852
+ML-0172,Salbutamol Inhaler,-542,1,21.0,40.7,1,0.83
+ML-0173,Pantoprazole 40mg,-129,1,40.7,60.9,0,0.833
+ML-0174,Ranitidine 150mg,599,1,18.1,47.3,0,0.767
+ML-0175,Folic Acid 5mg,542,1,40.9,64.1,0,0.79
+ML-0176,Atorvastatin 10mg,60,1,29.6,44.1,0,0.955
+ML-0177,Pantoprazole 40mg,323,0,28.1,44.8,0,0.882
+ML-0178,Amlodipine 5mg,322,1,40.6,38.4,0,0.968
+ML-0179,Ranitidine 150mg,362,1,31.9,40.5,0,0.876
+ML-0180,Omeprazole 20mg,673,0,37.6,40.3,0,0.932
+ML-0181,Cough Syrup 100ml,594,1,35.2,37.7,0,0.829
+ML-0182,Amlodipine 5mg,-653,1,17.0,38.9,1,0.81
+ML-0183,Metformin 500mg,447,1,39.6,50.4,0,0.826
+ML-0184,Salbutamol Inhaler,156,1,15.5,63.7,0,0.85
+ML-0185,Folic Acid 5mg,-601,1,33.9,33.6,1,0.973
+ML-0186,Atorvastatin 10mg,-137,1,31.4,44.1,1,0.972
+ML-0187,Salbutamol Inhaler,79,1,27.8,56.7,0,0.738
+ML-0188,Salbutamol Inhaler,387,1,40.9,37.2,0,0.89
+ML-0189,Pantoprazole 40mg,-708,1,18.3,30.3,1,0.893
+ML-0190,Ranitidine 150mg,391,1,23.2,67.4,0,0.953
+ML-0191,Pantoprazole 40mg,-297,0,39.5,72.6,0,0.74
+ML-0192,Azithromycin 250mg,-278,1,20.2,39.1,1,0.942
+ML-0193,Paracetamol 500mg,394,0,32.4,33.7,0,0.888
+ML-0194,Insulin Glargine,-529,1,34.6,54.4,1,0.829
+ML-0195,Vitamin D3 Tablets,644,1,17.7,61.0,0,0.952
+ML-0196,Amlodipine 5mg,265,0,23.9,63.0,0,0.894
+ML-0197,Vitamin D3 Tablets,428,1,36.8,77.9,0,0.747
+ML-0198,Amlodipine 5mg,-226,1,34.2,62.0,1,0.816
+ML-0199,Pantoprazole 40mg,-455,1,38.7,53.1,0,0.8
+ML-0200,Lisinopril 5mg,267,1,19.7,60.3,0,0.936
+ML-0201,Vitamin D3 Tablets,373,1,22.1,74.3,0,0.721
+ML-0202,Metformin 500mg,-692,1,36.9,58.9,0,0.915
+ML-0203,Omeprazole 20mg,-655,1,29.7,79.9,1,0.863
+ML-0204,Vitamin D3 Tablets,19,0,21.0,68.6,0,0.905
+ML-0205,Lisinopril 5mg,-456,0,28.5,34.5,0,0.802
+ML-0206,Amoxicillin 250mg,627,1,37.9,70.3,0,0.872
+ML-0207,Azithromycin 250mg,322,1,27.0,39.0,0,0.966
+ML-0208,Vitamin D3 Tablets,260,1,16.1,68.1,0,0.765
+ML-0209,Insulin Glargine,26,1,16.2,40.3,0,0.954
+ML-0210,Pantoprazole 40mg,64,0,39.8,74.1,0,0.711
+ML-0211,Amlodipine 5mg,-519,1,37.5,43.2,0,0.852
+ML-0212,Azithromycin 250mg,41,0,24.9,62.7,0,0.934
+ML-0213,Doxycycline 100mg,-215,0,41.3,41.1,0,0.814
+ML-0214,Pantoprazole 40mg,267,0,39.0,30.3,0,0.947
+ML-0215,Multivitamin Capsules,-391,1,17.1,62.2,1,0.801
+ML-0216,Azithromycin 250mg,-408,1,31.3,70.8,1,0.909
+ML-0217,Cough Syrup 100ml,-54,1,28.0,53.9,1,0.801
+ML-0218,Azithromycin 250mg,595,0,15.6,32.2,0,0.861
+ML-0219,Azithromycin 250mg,-455,1,39.1,37.3,0,0.747
+ML-0220,Azithromycin 250mg,328,0,31.2,58.2,0,0.705
+ML-0221,Lisinopril 5mg,-555,1,27.1,79.6,1,0.958
+ML-0222,Azithromycin 250mg,-281,0,31.2,69.7,0,0.93
+ML-0223,Azithromycin 250mg,546,1,19.5,64.3,0,0.958
+ML-0224,Folic Acid 5mg,479,1,21.2,49.3,0,0.73
+ML-0225,Omeprazole 20mg,340,0,37.3,60.3,0,0.75
+ML-0226,Folic Acid 5mg,498,1,38.7,56.6,0,0.911
+ML-0227,Metformin 500mg,257,1,39.4,57.0,0,0.7
+ML-0228,Cough Syrup 100ml,339,0,25.0,32.2,0,0.848
+ML-0229,Cetirizine 10mg,257,0,24.5,70.2,0,0.954
+ML-0230,Clonazepam 0.5mg,-530,0,18.6,53.9,0,0.765
+ML-0231,Metformin 500mg,-150,0,22.0,30.3,0,0.908
+ML-0232,Amoxicillin 250mg,453,1,29.0,48.8,0,0.758
+ML-0233,Amlodipine 5mg,107,1,17.9,51.3,0,0.864
+ML-0234,Insulin Glargine,367,0,30.2,60.6,0,0.978
+ML-0235,Salbutamol Inhaler,-313,0,29.9,57.9,0,0.75
+ML-0236,Ranitidine 150mg,406,0,21.9,45.3,0,0.796
+ML-0237,Salbutamol Inhaler,-448,1,35.2,52.3,0,0.896
+ML-0238,Azithromycin 250mg,-525,1,28.7,69.3,1,0.942
+ML-0239,Folic Acid 5mg,697,1,19.3,78.2,0,0.701
+ML-0240,Metformin 500mg,-433,0,40.0,51.8,0,0.718
+ML-0241,Cetirizine 10mg,29,1,31.4,66.2,0,0.961
+ML-0242,Salbutamol Inhaler,527,1,34.2,59.9,0,0.965
+ML-0243,Azithromycin 250mg,581,0,26.9,40.1,0,0.884
+ML-0244,Doxycycline 100mg,-145,1,15.9,60.0,1,0.874
+ML-0245,Cetirizine 10mg,529,1,33.2,48.0,0,0.883
+ML-0246,Azithromycin 250mg,-553,1,36.1,47.7,0,0.811
+ML-0247,Clonazepam 0.5mg,-320,1,34.9,33.4,1,0.772
+ML-0248,Lisinopril 5mg,415,1,24.4,70.8,0,0.763
+ML-0249,Omeprazole 20mg,201,0,30.5,43.1,0,0.814
+ML-0250,Atorvastatin 10mg,414,1,28.6,47.0,0,0.733
+ML-0251,Doxycycline 100mg,-203,1,33.7,78.3,1,0.885
+ML-0252,Cetirizine 10mg,-35,0,33.4,74.8,0,0.941
+ML-0253,Ibuprofen 400mg,-492,1,16.8,61.7,1,0.989
+ML-0254,Cetirizine 10mg,-84,0,40.8,55.8,0,0.703
+ML-0255,Insulin Glargine,-222,1,17.5,63.7,1,0.947
+ML-0256,Metformin 500mg,405,1,27.9,47.7,0,0.95
+ML-0257,Insulin Glargine,-356,1,28.5,40.0,1,0.927
+ML-0258,Insulin Glargine,-307,1,20.5,42.5,1,0.898
+ML-0259,Vitamin D3 Tablets,-512,1,39.8,63.8,0,0.886
+ML-0260,Folic Acid 5mg,-717,1,37.9,48.6,0,0.788
+ML-0261,Clonazepam 0.5mg,-168,0,19.9,68.2,0,0.843
+ML-0262,Salbutamol Inhaler,-276,1,16.5,70.0,1,0.865
+ML-0263,Ranitidine 150mg,-664,1,25.6,64.3,1,0.792
+ML-0264,Atorvastatin 10mg,700,0,23.5,30.4,0,0.889
+ML-0265,Salbutamol Inhaler,459,1,23.8,60.6,0,0.773
+ML-0266,Ranitidine 150mg,-192,1,22.3,77.9,1,0.832
+ML-0267,Azithromycin 250mg,291,0,20.7,65.0,0,0.804
+ML-0268,Salbutamol Inhaler,-158,0,19.9,36.6,0,0.861
+ML-0269,Cetirizine 10mg,-526,1,36.7,57.8,0,0.94
+ML-0270,Omeprazole 20mg,-432,1,27.8,30.5,1,0.851
+ML-0271,Vitamin D3 Tablets,561,1,36.2,45.0,0,0.857
+ML-0272,Clonazepam 0.5mg,-633,0,17.7,38.2,0,0.76
+ML-0273,Insulin Glargine,245,1,27.1,46.7,0,0.801
+ML-0274,Ranitidine 150mg,411,1,24.3,50.6,0,0.798
+ML-0275,Folic Acid 5mg,-323,1,41.4,44.2,0,0.791
+ML-0276,Doxycycline 100mg,268,0,39.0,49.1,0,0.78
+ML-0277,Vitamin D3 Tablets,-387,1,26.4,60.6,1,0.847
+ML-0278,Metformin 500mg,-568,1,24.3,45.7,1,0.907
+ML-0279,Insulin Glargine,509,0,22.3,52.2,0,0.942
+ML-0280,Pantoprazole 40mg,472,0,26.2,39.2,0,0.706
+ML-0281,Cetirizine 10mg,625,1,40.4,65.0,0,0.722
+ML-0282,Azithromycin 250mg,83,1,17.6,76.8,0,0.832
+ML-0283,Paracetamol 500mg,-677,0,29.1,79.8,0,0.729
+ML-0284,Folic Acid 5mg,-412,1,32.7,74.3,1,0.824
+ML-0285,Cetirizine 10mg,-149,0,31.9,36.6,0,0.935
+ML-0286,Amoxicillin 250mg,-659,1,38.2,46.3,0,0.833
+ML-0287,Ranitidine 150mg,-173,0,18.6,77.4,0,0.851
+ML-0288,Clonazepam 0.5mg,493,0,32.0,61.8,0,0.858
+ML-0289,Doxycycline 100mg,580,1,39.5,54.1,0,0.764
+ML-0290,Metformin 500mg,174,1,24.9,43.0,0,0.785
+ML-0291,Amoxicillin 250mg,341,1,24.3,53.5,0,0.702
+ML-0292,Ibuprofen 400mg,247,1,15.2,51.5,0,0.782
+ML-0293,Cetirizine 10mg,-716,1,20.1,74.1,1,0.855
+ML-0294,Cetirizine 10mg,-396,0,37.4,41.0,0,0.722
+ML-0295,Cetirizine 10mg,328,1,22.7,67.1,0,0.926
+ML-0296,Cough Syrup 100ml,-345,1,19.9,44.5,1,0.903
+ML-0297,Folic Acid 5mg,197,1,33.9,54.6,0,0.79
+ML-0298,Vitamin D3 Tablets,-629,1,20.0,35.1,1,0.815
+ML-0299,Multivitamin Capsules,-714,1,17.4,30.7,1,0.802
+ML-0300,Cough Syrup 100ml,-92,0,41.9,53.2,0,0.922
+ML-0301,Amlodipine 5mg,-566,1,16.5,68.8,1,0.767
+ML-0302,Ibuprofen 400mg,-359,1,39.2,42.5,0,0.807
+ML-0303,Amoxicillin 250mg,-481,1,25.4,78.7,1,0.809
+ML-0304,Paracetamol 500mg,-323,0,34.9,34.7,0,0.886
+ML-0305,Omeprazole 20mg,238,0,33.4,45.6,0,0.79
+ML-0306,Paracetamol 500mg,395,1,21.8,61.9,0,0.756
+ML-0307,Paracetamol 500mg,635,1,41.3,41.8,0,0.822
+ML-0308,Amoxicillin 250mg,-388,1,30.8,49.8,1,0.808
+ML-0309,Paracetamol 500mg,460,0,33.6,37.7,0,0.916
+ML-0310,Cetirizine 10mg,-408,0,17.5,60.9,0,0.961
+ML-0311,Paracetamol 500mg,-608,1,32.4,65.1,1,0.94
+ML-0312,Vitamin D3 Tablets,269,1,23.6,57.9,0,0.881
+ML-0313,Pantoprazole 40mg,168,1,15.6,48.9,0,0.903
+ML-0314,Insulin Glargine,-650,0,34.1,58.0,0,0.852
+ML-0315,Ibuprofen 400mg,-342,1,29.7,46.2,1,0.862
+ML-0316,Folic Acid 5mg,405,1,16.9,37.8,0,0.783
+ML-0317,Insulin Glargine,379,1,27.3,68.8,0,0.842
+ML-0318,Azithromycin 250mg,-692,1,36.0,41.9,0,0.902
+ML-0319,Ranitidine 150mg,63,1,29.1,54.9,0,0.854
+ML-0320,Folic Acid 5mg,-151,1,26.1,46.1,1,0.773
+ML-0321,Metformin 500mg,-641,1,19.8,31.6,1,0.776
+ML-0322,Omeprazole 20mg,-528,1,30.4,71.8,1,0.908
+ML-0323,Doxycycline 100mg,547,1,16.3,41.0,0,0.901
+ML-0324,Amoxicillin 250mg,-303,0,40.1,71.6,0,0.831
+ML-0325,Paracetamol 500mg,9,0,37.2,69.7,0,0.716
+ML-0326,Folic Acid 5mg,-186,1,34.8,71.7,1,0.769
+ML-0327,Omeprazole 20mg,333,1,17.7,41.6,0,0.808
+ML-0328,Omeprazole 20mg,347,1,30.4,77.4,0,0.856
+ML-0329,Ranitidine 150mg,120,1,35.7,58.8,0,0.889
+ML-0330,Cough Syrup 100ml,-517,1,36.4,57.5,0,0.841
+ML-0331,Azithromycin 250mg,363,0,40.2,75.1,0,0.854
+ML-0332,Amlodipine 5mg,31,0,35.6,51.5,0,0.903
+ML-0333,Folic Acid 5mg,-238,1,25.1,57.5,1,0.929
+ML-0334,Pantoprazole 40mg,196,0,40.9,30.0,0,0.71
+ML-0335,Lisinopril 5mg,490,1,29.0,79.7,0,0.785
+ML-0336,Lisinopril 5mg,-276,1,38.1,31.1,0,0.93
+ML-0337,Insulin Glargine,403,1,17.5,53.0,0,0.744
+ML-0338,Insulin Glargine,21,1,21.3,70.6,0,0.726
+ML-0339,Salbutamol Inhaler,435,1,34.8,66.2,0,0.922
+ML-0340,Azithromycin 250mg,269,1,31.1,45.0,0,0.905
+ML-0341,Clonazepam 0.5mg,51,1,36.1,76.1,0,0.794
+ML-0342,Cough Syrup 100ml,123,1,38.5,41.3,0,0.883
+ML-0343,Folic Acid 5mg,-707,0,16.5,56.2,0,0.789
+ML-0344,Clonazepam 0.5mg,-424,1,28.6,41.0,1,0.762
+ML-0345,Salbutamol Inhaler,182,1,21.0,44.5,0,0.81
+ML-0346,Vitamin D3 Tablets,-42,1,27.8,67.3,1,0.882
+ML-0347,Insulin Glargine,-556,0,28.5,68.7,0,0.737
+ML-0348,Vitamin D3 Tablets,254,1,28.2,62.6,0,0.755
+ML-0349,Folic Acid 5mg,343,1,21.5,43.3,0,0.82
+ML-0350,Clonazepam 0.5mg,-547,1,33.1,51.2,1,0.834
+ML-0351,Amlodipine 5mg,-25,1,35.8,38.5,0,0.798
+ML-0352,Multivitamin Capsules,546,1,26.9,76.2,0,0.765
+ML-0353,Pantoprazole 40mg,-411,1,18.0,32.7,1,0.978
+ML-0354,Vitamin D3 Tablets,-141,1,24.3,70.2,1,0.823
+ML-0355,Ibuprofen 400mg,-684,1,20.6,56.9,1,0.799
+ML-0356,Doxycycline 100mg,-201,0,31.8,79.6,0,0.895
+ML-0357,Amoxicillin 250mg,41,1,21.9,33.0,0,0.756
+ML-0358,Folic Acid 5mg,-175,1,27.6,77.3,1,0.766
+ML-0359,Insulin Glargine,627,1,38.3,31.0,0,0.943
+ML-0360,Salbutamol Inhaler,-257,0,28.7,65.5,0,0.953
+ML-0361,Ibuprofen 400mg,492,1,20.0,55.0,0,0.828
+ML-0362,Amoxicillin 250mg,-649,1,39.9,45.2,0,0.837
+ML-0363,Azithromycin 250mg,-693,1,33.5,47.8,1,0.823
+ML-0364,Doxycycline 100mg,-166,1,31.9,73.9,1,0.964
+ML-0365,Amoxicillin 250mg,406,1,21.1,47.1,0,0.81
+ML-0366,Vitamin D3 Tablets,-551,0,29.1,63.9,0,0.944
+ML-0367,Cetirizine 10mg,124,1,30.5,51.3,0,0.787
+ML-0368,Folic Acid 5mg,-56,0,29.6,40.3,0,0.739
+ML-0369,Ranitidine 150mg,670,1,38.3,45.4,0,0.897
+ML-0370,Doxycycline 100mg,-454,0,41.9,78.8,0,0.741
+ML-0371,Clonazepam 0.5mg,-407,1,16.8,56.6,1,0.923
+ML-0372,Azithromycin 250mg,-80,1,34.6,68.3,1,0.961
+ML-0373,Cough Syrup 100ml,112,1,27.0,76.7,0,0.95
+ML-0374,Insulin Glargine,-419,1,17.9,39.2,1,0.933
+ML-0375,Folic Acid 5mg,533,1,31.4,60.6,0,0.867
+ML-0376,Cetirizine 10mg,677,1,24.7,64.4,0,0.833
+ML-0377,Doxycycline 100mg,508,0,34.2,48.7,0,0.939
+ML-0378,Ibuprofen 400mg,240,1,19.4,41.3,0,0.814
+ML-0379,Amoxicillin 250mg,-178,0,21.0,63.6,0,0.757
+ML-0380,Omeprazole 20mg,-595,1,40.0,79.3,0,0.943
+ML-0381,Ibuprofen 400mg,678,1,38.4,74.4,0,0.82
+ML-0382,Paracetamol 500mg,515,0,34.4,49.7,0,0.963
+ML-0383,Clonazepam 0.5mg,486,1,29.1,52.6,0,0.932
+ML-0384,Paracetamol 500mg,-227,0,41.6,32.0,0,0.808
+ML-0385,Paracetamol 500mg,-342,1,26.9,74.2,1,0.936
+ML-0386,Lisinopril 5mg,214,1,26.4,60.7,0,0.715
+ML-0387,Doxycycline 100mg,-439,0,37.4,52.6,0,0.902
+ML-0388,Atorvastatin 10mg,-362,1,25.6,46.2,1,0.756
+ML-0389,Multivitamin Capsules,478,1,38.8,34.5,0,0.791
+ML-0390,Azithromycin 250mg,-477,1,18.1,52.5,1,0.837
+ML-0391,Doxycycline 100mg,718,0,34.6,78.8,0,0.871
+ML-0392,Azithromycin 250mg,45,0,16.2,38.5,0,0.794
+ML-0393,Vitamin D3 Tablets,-398,1,19.8,65.6,1,0.851
+ML-0394,Lisinopril 5mg,183,1,31.9,35.9,0,0.737
+ML-0395,Omeprazole 20mg,-723,1,15.3,54.9,1,0.87
+ML-0396,Amoxicillin 250mg,515,0,21.4,59.4,0,0.833
+ML-0397,Cough Syrup 100ml,174,1,31.2,30.3,0,0.947
+ML-0398,Insulin Glargine,539,1,16.3,37.4,0,0.883
+ML-0399,Paracetamol 500mg,-433,1,33.0,71.9,1,0.822
+ML-0400,Metformin 500mg,-630,1,26.3,38.9,1,0.911
+ML-0401,Folic Acid 5mg,623,1,41.1,67.5,0,0.801
+ML-0402,Paracetamol 500mg,-540,1,23.7,74.9,1,0.947
+ML-0403,Cough Syrup 100ml,397,1,22.9,36.7,0,0.894
+ML-0404,Insulin Glargine,-56,0,29.2,64.8,0,0.871
+ML-0405,Atorvastatin 10mg,440,1,28.1,64.4,0,0.961
+ML-0406,Lisinopril 5mg,144,1,22.0,58.8,0,0.875
+ML-0407,Vitamin D3 Tablets,528,0,29.0,61.6,0,0.838
+ML-0408,Azithromycin 250mg,518,1,34.1,79.0,0,0.7
+ML-0409,Amoxicillin 250mg,222,1,34.9,40.4,0,0.872
+ML-0410,Cough Syrup 100ml,117,1,24.0,58.0,0,0.879
+ML-0411,Amoxicillin 250mg,581,1,33.6,42.7,0,0.719
+ML-0412,Lisinopril 5mg,307,1,35.7,35.7,0,0.793
+ML-0413,Salbutamol Inhaler,435,1,37.5,39.7,0,0.933
+ML-0414,Ibuprofen 400mg,241,1,32.4,54.1,0,0.876
+ML-0415,Ranitidine 150mg,-44,0,36.2,50.7,0,0.908
+ML-0416,Doxycycline 100mg,-117,1,30.0,30.9,1,0.889
+ML-0417,Amlodipine 5mg,-6,1,41.2,44.0,0,0.709
+ML-0418,Salbutamol Inhaler,553,1,30.4,49.5,0,0.867
+ML-0419,Lisinopril 5mg,714,1,34.2,43.6,0,0.724
+ML-0420,Cetirizine 10mg,31,0,37.4,45.1,0,0.847
+ML-0421,Azithromycin 250mg,-501,1,36.2,68.9,0,0.956
+ML-0422,Multivitamin Capsules,306,1,36.6,75.2,0,0.743
+ML-0423,Amlodipine 5mg,260,1,35.9,37.2,0,0.944
+ML-0424,Doxycycline 100mg,655,1,20.5,31.8,0,0.809
+ML-0425,Doxycycline 100mg,-493,1,23.4,32.2,1,0.954
+ML-0426,Metformin 500mg,-48,0,39.0,35.2,0,0.915
+ML-0427,Lisinopril 5mg,-684,1,32.2,40.5,1,0.798
+ML-0428,Lisinopril 5mg,-164,1,35.9,63.6,0,0.776
+ML-0429,Azithromycin 250mg,-170,1,15.4,61.1,1,0.873
+ML-0430,Omeprazole 20mg,381,1,29.8,43.6,0,0.964
+ML-0431,Lisinopril 5mg,445,1,19.6,45.6,0,0.95
+ML-0432,Ranitidine 150mg,178,1,18.5,53.5,0,0.889
+ML-0433,Atorvastatin 10mg,55,1,17.3,49.6,0,0.897
+ML-0434,Clonazepam 0.5mg,559,0,31.6,45.6,0,0.929
+ML-0435,Ranitidine 150mg,-570,0,30.3,34.6,0,0.925
+ML-0436,Multivitamin Capsules,-531,0,23.4,62.2,0,0.915
+ML-0437,Ibuprofen 400mg,-256,1,18.9,74.8,1,0.812
+ML-0438,Pantoprazole 40mg,72,1,33.9,63.3,0,0.921
+ML-0439,Amlodipine 5mg,198,0,15.8,53.8,0,0.798
+ML-0440,Multivitamin Capsules,-381,1,35.7,60.2,0,0.736
+ML-0441,Atorvastatin 10mg,100,1,23.8,62.5,0,0.922
+ML-0442,Ranitidine 150mg,214,0,30.9,41.9,0,0.768
+ML-0443,Azithromycin 250mg,257,0,16.8,40.4,0,0.894
+ML-0444,Cough Syrup 100ml,161,1,29.7,41.8,0,0.886
+ML-0445,Metformin 500mg,727,0,18.1,59.8,0,0.791
+ML-0446,Atorvastatin 10mg,181,1,23.3,50.3,0,0.868
+ML-0447,Folic Acid 5mg,46,1,28.3,63.0,0,0.725
+ML-0448,Vitamin D3 Tablets,459,1,35.4,63.0,0,0.827
+ML-0449,Lisinopril 5mg,68,0,20.3,64.1,0,0.789
+ML-0450,Clonazepam 0.5mg,661,1,39.8,76.8,0,0.901
+ML-0451,Pantoprazole 40mg,-548,1,31.5,55.5,1,0.953
+ML-0452,Lisinopril 5mg,-603,1,39.3,78.4,0,0.7
+ML-0453,Ranitidine 150mg,5,1,38.3,73.3,0,0.766
+ML-0454,Clonazepam 0.5mg,77,1,34.2,50.3,0,0.822
+ML-0455,Omeprazole 20mg,626,1,27.8,39.4,0,0.808
+ML-0456,Pantoprazole 40mg,124,1,22.8,73.6,0,0.735
+ML-0457,Amoxicillin 250mg,-584,1,18.9,74.2,1,0.908
+ML-0458,Vitamin D3 Tablets,-557,1,32.3,50.8,1,0.859
+ML-0459,Folic Acid 5mg,141,1,27.3,51.2,0,0.93
+ML-0460,Salbutamol Inhaler,-3,1,20.0,60.2,1,0.889
+ML-0461,Cetirizine 10mg,728,1,26.1,57.3,0,0.803
+ML-0462,Paracetamol 500mg,433,0,34.0,35.7,0,0.835
+ML-0463,Metformin 500mg,-440,1,27.6,33.9,1,0.964
+ML-0464,Metformin 500mg,-228,0,32.0,63.2,0,0.887
+ML-0465,Ranitidine 150mg,457,1,31.6,75.2,0,0.85
+ML-0466,Amoxicillin 250mg,230,0,28.8,53.5,0,0.905
+ML-0467,Cough Syrup 100ml,-8,1,22.8,31.8,1,0.971
+ML-0468,Lisinopril 5mg,424,1,16.7,53.7,0,0.747
+ML-0469,Paracetamol 500mg,614,1,36.8,61.2,0,0.78
+ML-0470,Metformin 500mg,-471,1,38.0,43.9,0,0.737
+ML-0471,Insulin Glargine,-167,1,15.4,35.6,1,0.792
+ML-0472,Clonazepam 0.5mg,-421,0,25.0,38.8,0,0.919
+ML-0473,Cetirizine 10mg,263,1,36.6,73.1,0,0.796
+ML-0474,Metformin 500mg,-433,1,37.6,67.6,0,0.816
+ML-0475,Salbutamol Inhaler,-243,0,34.6,38.4,0,0.862
+ML-0476,Pantoprazole 40mg,-619,1,35.4,35.8,0,0.747
+ML-0477,Salbutamol Inhaler,245,1,27.9,77.4,0,0.958
+ML-0478,Cetirizine 10mg,47,0,27.8,37.3,0,0.944
+ML-0479,Amoxicillin 250mg,-139,0,25.3,45.8,0,0.848
+ML-0480,Paracetamol 500mg,-531,1,40.8,51.6,0,0.957
+ML-0481,Insulin Glargine,-44,1,22.2,34.9,1,0.907
+ML-0482,Salbutamol Inhaler,214,1,34.8,59.4,0,0.755
+ML-0483,Amlodipine 5mg,657,1,23.5,30.5,0,0.702
+ML-0484,Metformin 500mg,-706,0,17.6,35.2,0,0.825
+ML-0485,Cetirizine 10mg,-150,1,20.2,31.2,1,0.772
+ML-0486,Folic Acid 5mg,614,1,40.7,61.9,0,0.898
+ML-0487,Atorvastatin 10mg,-554,1,25.2,68.2,1,0.905
+ML-0488,Azithromycin 250mg,-503,1,21.8,53.3,1,0.975
+ML-0489,Multivitamin Capsules,-164,0,33.7,63.4,0,0.916
+ML-0490,Insulin Glargine,-399,1,22.5,33.1,1,0.843
+ML-0491,Paracetamol 500mg,-202,1,19.8,33.5,1,0.985
+ML-0492,Omeprazole 20mg,519,0,19.8,54.6,0,0.74
+ML-0493,Cough Syrup 100ml,-283,1,39.6,65.8,0,0.729
+ML-0494,Metformin 500mg,-586,1,36.0,30.9,0,0.839
+ML-0495,Amoxicillin 250mg,-653,0,22.2,65.0,0,0.953
+ML-0496,Clonazepam 0.5mg,-723,0,27.9,50.2,0,0.904
+ML-0497,Metformin 500mg,376,1,15.1,77.7,0,0.929
+ML-0498,Ibuprofen 400mg,-482,1,24.0,45.1,1,0.763
+ML-0499,Metformin 500mg,18,1,17.2,53.0,0,0.915
+ML-0500,Omeprazole 20mg,-369,1,41.1,63.0,0,0.784

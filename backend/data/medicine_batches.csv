@@ -1,0 +1,81 @@
+batch_id,donation_id,medicine_name,category,quantity,classification,confidence_score,expiry_date,days_remaining,packaging_intact,storage_temp_c,status,sorted_by,sorted_at,ngo_name,redistributed_at,disposal_facility,disposed_at,blockchain_tx_id
+BAT-0001,DON-0097,Azithromycin 250mg,Antibiotics,19,valid,0.846,2027-11-11,332,False,37.3,REDISTRIBUTED,Priya Sorter,2026-06-19,Jan Swasthya NGO,2026-07-03,,,TX-003B5BBDB9A9
+BAT-0002,DON-0059,Pantoprazole 40mg,Gastro,28,valid,0.865,2027-08-14,44,True,29.7,REQUESTED,Priya Sorter,2026-06-16,,,,,
+BAT-0003,DON-0072,Pantoprazole 40mg,Gastro,25,valid,0.887,2027-03-02,512,True,31.0,IN_STOCK,Priya Sorter,2026-06-16,,,,,
+BAT-0004,DON-0064,Multivitamin Capsules,Supplements,12,expired,0.732,2026-02-01,0,True,22.7,DISPOSED,Priya Sorter,2026-06-19,,,GreenCycle Pharma Waste - Mysuru,2026-07-04,TX-006451FDA3EB
+BAT-0005,DON-0054,Vitamin D3 Tablets,Supplements,46,valid,0.879,2027-07-20,716,True,34.7,REDISTRIBUTED,Priya Sorter,2026-06-17,People's Health Centre,2026-06-23,,,TX-003F02794EEF
+BAT-0006,DON-0028,Cough Syrup 100ml,Respiratory,33,expired,0.906,2026-02-12,0,False,37.0,IN_STOCK,Priya Sorter,2026-06-25,,,,,
+BAT-0007,DON-0059,Atorvastatin 10mg,Cardiology,10,expired,0.794,2025-12-29,0,True,30.8,DISPOSED,Priya Sorter,2026-06-17,,,GreenCycle Pharma Waste - Mysuru,2026-06-30,TX-003740534FE0
+BAT-0008,DON-0027,Amoxicillin 250mg,Antibiotics,9,valid,0.932,2027-06-12,279,True,29.7,IN_STOCK,Priya Sorter,2026-06-29,,,,,
+BAT-0009,DON-0019,Amlodipine 5mg,Cardiology,13,expired,0.795,2025-09-03,0,True,34.0,IN_STOCK,Priya Sorter,2026-07-03,,,,,
+BAT-0010,DON-0095,Amoxicillin 250mg,Antibiotics,31,valid,0.767,2027-07-07,273,True,32.9,REDISTRIBUTED,Priya Sorter,2026-06-21,Jan Swasthya NGO,2026-07-06,,,TX-003755E0EDB3
+BAT-0011,DON-0029,Multivitamin Capsules,Supplements,44,expired,0.842,2025-10-16,0,True,32.5,IN_STOCK,Priya Sorter,2026-06-20,,,,,
+BAT-0012,DON-0055,Lisinopril 5mg,Cardiology,48,valid,0.949,2026-08-06,92,True,27.8,REQUESTED,Priya Sorter,2026-06-22,,,,,
+BAT-0013,DON-0036,Metformin 500mg,Antidiabetic,44,expired,0.738,2026-01-22,0,True,25.6,IN_STOCK,Priya Sorter,2026-06-17,,,,,
+BAT-0014,DON-0090,Doxycycline 100mg,Antibiotics,12,valid,0.747,2027-12-05,649,True,26.6,REQUESTED,Priya Sorter,2026-06-29,,,,,
+BAT-0015,DON-0041,Cough Syrup 100ml,Respiratory,32,valid,0.917,2027-10-13,438,True,31.3,REQUESTED,Priya Sorter,2026-06-25,,,,,
+BAT-0016,DON-0011,Vitamin D3 Tablets,Supplements,10,expired,0.745,2025-11-05,0,False,19.9,IN_STOCK,Priya Sorter,2026-06-25,,,,,
+BAT-0017,DON-0097,Vitamin D3 Tablets,Supplements,32,valid,0.831,2028-02-26,605,True,37.4,REDISTRIBUTED,Priya Sorter,2026-06-17,Jan Swasthya NGO,2026-07-03,,,TX-00C2281BA39F
+BAT-0018,DON-0062,Lisinopril 5mg,Cardiology,19,valid,0.762,2028-02-17,549,True,25.0,IN_STOCK,Priya Sorter,2026-06-19,,,,,
+BAT-0019,DON-0072,Pantoprazole 40mg,Gastro,44,valid,0.938,2027-04-17,617,True,30.2,IN_STOCK,Priya Sorter,2026-06-28,,,,,
+BAT-0020,DON-0024,Amoxicillin 250mg,Antibiotics,14,valid,0.815,2028-06-24,346,False,19.4,REQUESTED,Priya Sorter,2026-06-16,,,,,
+BAT-0021,DON-0044,Amoxicillin 250mg,Antibiotics,15,valid,0.833,2027-12-31,250,True,24.2,REQUESTED,Priya Sorter,2026-06-26,,,,,
+BAT-0022,DON-0007,Clonazepam 0.5mg,Neurology,48,valid,0.924,2026-08-28,189,True,23.4,IN_STOCK,Priya Sorter,2026-06-23,,,,,
+BAT-0023,DON-0037,Ibuprofen 400mg,Analgesics,48,expired,0.751,2025-12-05,0,False,28.5,DISPOSED,Priya Sorter,2026-06-27,,,GreenCycle Pharma Waste - Mysuru,2026-06-28,TX-0033B685B9E8
+BAT-0024,DON-0028,Paracetamol 500mg,Analgesics,13,valid,0.775,2028-03-10,86,True,23.8,IN_STOCK,Priya Sorter,2026-07-03,,,,,
+BAT-0025,DON-0091,Amoxicillin 250mg,Antibiotics,19,valid,0.823,2027-09-19,209,True,19.4,IN_STOCK,Priya Sorter,2026-07-05,,,,,
+BAT-0026,DON-0015,Cough Syrup 100ml,Respiratory,30,valid,0.912,2026-09-23,350,True,37.3,REDISTRIBUTED,Priya Sorter,2026-07-01,Aarogya Trust,2026-06-24,,,TX-0061B364E5C7
+BAT-0027,DON-0014,Folic Acid 5mg,Supplements,20,valid,0.838,2028-06-11,400,False,29.8,IN_STOCK,Priya Sorter,2026-06-20,,,,,
+BAT-0028,DON-0022,Metformin 500mg,Antidiabetic,9,valid,0.81,2027-05-19,377,True,28.6,IN_STOCK,Priya Sorter,2026-06-30,,,,,
+BAT-0029,DON-0033,Pantoprazole 40mg,Gastro,17,valid,0.748,2028-04-26,181,True,30.0,IN_STOCK,Priya Sorter,2026-06-16,,,,,
+BAT-0030,DON-0098,Metformin 500mg,Antidiabetic,42,valid,0.924,2028-04-09,535,False,31.6,REQUESTED,Priya Sorter,2026-06-18,,,,,
+BAT-0031,DON-0061,Folic Acid 5mg,Supplements,33,valid,0.839,2028-04-08,353,True,33.9,IN_STOCK,Priya Sorter,2026-06-18,,,,,
+BAT-0032,DON-0008,Paracetamol 500mg,Analgesics,28,valid,0.842,2026-09-19,347,True,19.5,REQUESTED,Priya Sorter,2026-07-04,,,,,
+BAT-0033,DON-0084,Folic Acid 5mg,Supplements,17,valid,0.841,2027-08-03,503,True,30.1,REDISTRIBUTED,Priya Sorter,2026-06-20,People's Health Centre,2026-07-05,,,TX-00AA17C70089
+BAT-0034,DON-0044,Vitamin D3 Tablets,Supplements,50,expired,0.939,2025-11-17,0,True,28.1,IN_STOCK,Priya Sorter,2026-07-01,,,,,
+BAT-0035,DON-0050,Paracetamol 500mg,Analgesics,31,valid,0.818,2027-09-27,479,True,31.6,REDISTRIBUTED,Priya Sorter,2026-07-05,People's Health Centre,2026-07-01,,,TX-00603374CFD9
+BAT-0036,DON-0078,Amlodipine 5mg,Cardiology,14,valid,0.788,2026-10-10,601,True,19.6,REDISTRIBUTED,Priya Sorter,2026-07-02,Aarogya Trust,2026-06-27,,,TX-00C022772716
+BAT-0037,DON-0091,Pantoprazole 40mg,Gastro,10,valid,0.755,2028-05-07,708,True,29.2,REQUESTED,Priya Sorter,2026-06-16,,,,,
+BAT-0038,DON-0055,Amlodipine 5mg,Cardiology,37,expired,0.894,2025-07-27,0,True,18.4,IN_STOCK,Priya Sorter,2026-06-27,,,,,
+BAT-0039,DON-0038,Azithromycin 250mg,Antibiotics,11,expired,0.99,2026-01-12,0,True,31.2,DISPOSED,Priya Sorter,2026-06-17,,,GreenCycle Pharma Waste - Mysuru,2026-07-03,TX-002A702164BC
+BAT-0040,DON-0099,Vitamin D3 Tablets,Supplements,44,valid,0.944,2026-12-10,196,True,32.4,IN_STOCK,Priya Sorter,2026-07-05,,,,,
+BAT-0041,DON-0061,Cough Syrup 100ml,Respiratory,17,valid,0.783,2027-03-06,484,True,31.6,REDISTRIBUTED,Priya Sorter,2026-06-18,Jan Swasthya NGO,2026-06-22,,,TX-006685B10D82
+BAT-0042,DON-0078,Multivitamin Capsules,Supplements,13,valid,0.981,2027-04-20,421,True,19.0,REDISTRIBUTED,Priya Sorter,2026-06-21,People's Health Centre,2026-06-23,,,TX-004B1996B0C0
+BAT-0043,DON-0098,Pantoprazole 40mg,Gastro,15,valid,0.797,2026-10-19,558,True,27.0,IN_STOCK,Priya Sorter,2026-06-20,,,,,
+BAT-0044,DON-0045,Vitamin D3 Tablets,Supplements,6,expired,0.941,2026-05-20,0,False,19.1,IN_STOCK,Priya Sorter,2026-06-20,,,,,
+BAT-0045,DON-0013,Pantoprazole 40mg,Gastro,50,valid,0.728,2026-09-27,413,True,33.8,IN_STOCK,Priya Sorter,2026-07-02,,,,,
+BAT-0046,DON-0003,Paracetamol 500mg,Analgesics,21,valid,0.886,2027-11-01,172,True,34.7,REDISTRIBUTED,Priya Sorter,2026-06-19,Aarogya Trust,2026-06-22,,,TX-002C305D2EC7
+BAT-0047,DON-0007,Folic Acid 5mg,Supplements,20,valid,0.801,2026-10-27,325,False,30.8,IN_STOCK,Priya Sorter,2026-06-17,,,,,
+BAT-0048,DON-0001,Multivitamin Capsules,Supplements,44,valid,0.914,2027-11-29,641,True,22.8,REDISTRIBUTED,Priya Sorter,2026-06-23,Hope Foundation,2026-06-29,,,TX-00849307B50C
+BAT-0049,DON-0003,Azithromycin 250mg,Antibiotics,29,expired,0.867,2026-05-23,0,False,18.9,DISPOSED,Priya Sorter,2026-06-24,,,GreenCycle Pharma Waste - Mysuru,2026-06-28,TX-00A4CA6A75D4
+BAT-0050,DON-0094,Pantoprazole 40mg,Gastro,47,valid,0.813,2026-07-22,395,True,33.4,IN_STOCK,Priya Sorter,2026-06-26,,,,,
+BAT-0051,DON-0024,Vitamin D3 Tablets,Supplements,13,valid,0.985,2028-01-16,376,True,32.3,REDISTRIBUTED,Priya Sorter,2026-06-22,City Free Clinic,2026-06-22,,,TX-00B8C2F7ECDE
+BAT-0052,DON-0040,Paracetamol 500mg,Analgesics,37,valid,0.805,2026-08-19,234,False,37.8,IN_STOCK,Priya Sorter,2026-06-19,,,,,
+BAT-0053,DON-0100,Ibuprofen 400mg,Analgesics,8,valid,0.816,2028-04-28,225,True,23.5,REQUESTED,Priya Sorter,2026-06-25,,,,,
+BAT-0054,DON-0064,Cough Syrup 100ml,Respiratory,28,expired,0.983,2025-06-20,0,True,34.0,DISPOSED,Priya Sorter,2026-06-23,,,SafeDispose Biomedical - Bengaluru,2026-07-01,TX-00C8C77E14B9
+BAT-0055,DON-0011,Metformin 500mg,Antidiabetic,25,valid,0.807,2027-01-06,588,True,24.1,REQUESTED,Priya Sorter,2026-06-17,,,,,
+BAT-0056,DON-0046,Cough Syrup 100ml,Respiratory,44,valid,0.731,2027-10-03,389,False,23.5,REQUESTED,Priya Sorter,2026-07-05,,,,,
+BAT-0057,DON-0078,Metformin 500mg,Antidiabetic,48,expired,0.763,2025-12-10,0,False,18.7,DISPOSED,Priya Sorter,2026-07-04,,,EcoPharm Disposal - Pune,2026-06-26,TX-003B506FBCF0
+BAT-0058,DON-0058,Cetirizine 10mg,Antihistamine,28,expired,0.729,2025-12-30,0,True,26.9,DISPOSED,Priya Sorter,2026-07-04,,,SafeDispose Biomedical - Bengaluru,2026-06-27,TX-00C46FBEA13C
+BAT-0059,DON-0032,Clonazepam 0.5mg,Neurology,12,valid,0.895,2027-07-16,437,True,32.7,REQUESTED,Priya Sorter,2026-06-21,,,,,
+BAT-0060,DON-0091,Doxycycline 100mg,Antibiotics,33,valid,0.929,2028-02-01,150,True,37.9,REQUESTED,Priya Sorter,2026-06-27,,,,,
+BAT-0061,DON-0092,Ibuprofen 400mg,Analgesics,33,valid,0.767,2026-11-21,105,True,34.2,REQUESTED,Priya Sorter,2026-06-26,,,,,
+BAT-0062,DON-0082,Pantoprazole 40mg,Gastro,16,expired,0.912,2025-09-27,0,True,28.2,DISPOSED,Priya Sorter,2026-07-03,,,SafeDispose Biomedical - Bengaluru,2026-07-04,TX-00CB35DC0AB4
+BAT-0063,DON-0071,Omeprazole 20mg,Gastro,13,expired,0.87,2026-03-06,0,True,19.3,DISPOSED,Priya Sorter,2026-06-24,,,GreenCycle Pharma Waste - Mysuru,2026-07-01,TX-008EA6E7DE5F
+BAT-0064,DON-0041,Ibuprofen 400mg,Analgesics,46,valid,0.754,2027-08-29,618,True,27.0,IN_STOCK,Priya Sorter,2026-06-20,,,,,
+BAT-0065,DON-0020,Pantoprazole 40mg,Gastro,24,valid,0.837,2028-01-21,685,True,21.2,REDISTRIBUTED,Priya Sorter,2026-06-29,City Free Clinic,2026-07-02,,,TX-009B683FEDF8
+BAT-0066,DON-0036,Pantoprazole 40mg,Gastro,13,expired,0.773,2025-10-13,0,True,30.3,DISPOSED,Priya Sorter,2026-07-04,,,GreenCycle Pharma Waste - Mysuru,2026-07-02,TX-00A53D4A5DC1
+BAT-0067,DON-0080,Doxycycline 100mg,Antibiotics,43,expired,0.766,2025-09-05,0,True,34.9,IN_STOCK,Priya Sorter,2026-06-18,,,,,
+BAT-0068,DON-0083,Paracetamol 500mg,Analgesics,41,expired,0.732,2026-06-21,0,True,31.0,IN_STOCK,Priya Sorter,2026-06-18,,,,,
+BAT-0069,DON-0062,Cough Syrup 100ml,Respiratory,20,expired,0.798,2026-06-20,0,False,23.9,DISPOSED,Priya Sorter,2026-07-04,,,EcoPharm Disposal - Pune,2026-06-28,TX-00653D5DEE9A
+BAT-0070,DON-0078,Paracetamol 500mg,Analgesics,14,valid,0.775,2027-09-04,525,True,35.2,REQUESTED,Priya Sorter,2026-06-26,,,,,
+BAT-0071,DON-0016,Pantoprazole 40mg,Gastro,22,expired,0.749,2026-04-30,0,False,23.0,DISPOSED,Priya Sorter,2026-07-03,,,EcoPharm Disposal - Pune,2026-06-28,TX-008E86597059
+BAT-0072,DON-0021,Paracetamol 500mg,Analgesics,25,valid,0.787,2027-08-03,660,True,21.8,REQUESTED,Priya Sorter,2026-07-01,,,,,
+BAT-0073,DON-0065,Ibuprofen 400mg,Analgesics,34,expired,0.726,2025-11-08,0,True,22.3,DISPOSED,Priya Sorter,2026-06-25,,,SafeDispose Biomedical - Bengaluru,2026-06-29,TX-007C3A71AEE7
+BAT-0074,DON-0056,Paracetamol 500mg,Analgesics,13,valid,0.865,2027-11-24,641,True,32.6,REDISTRIBUTED,Priya Sorter,2026-06-24,Aarogya Trust,2026-06-27,,,TX-0033215731DE
+BAT-0075,DON-0065,Pantoprazole 40mg,Gastro,33,valid,0.869,2026-08-27,613,True,34.5,REDISTRIBUTED,Priya Sorter,2026-06-17,City Free Clinic,2026-06-25,,,TX-00795B49E206
+BAT-0076,DON-0044,Folic Acid 5mg,Supplements,40,valid,0.935,2026-10-13,433,True,33.1,REQUESTED,Priya Sorter,2026-06-30,,,,,
+BAT-0077,DON-0092,Folic Acid 5mg,Supplements,26,valid,0.731,2027-11-30,71,False,28.4,IN_STOCK,Priya Sorter,2026-07-02,,,,,
+BAT-0078,DON-0095,Folic Acid 5mg,Supplements,24,expired,0.764,2026-04-25,0,True,28.1,DISPOSED,Priya Sorter,2026-06-20,,,EcoPharm Disposal - Pune,2026-07-01,TX-00B5460FE633
+BAT-0079,DON-0048,Ranitidine 150mg,Gastro,26,valid,0.94,2028-02-02,336,True,37.6,REQUESTED,Priya Sorter,2026-06-18,,,,,
+BAT-0080,DON-0034,Lisinopril 5mg,Cardiology,46,expired,0.881,2025-06-29,0,True,32.4,IN_STOCK,Priya Sorter,2026-06-18,,,,,
